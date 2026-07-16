@@ -1,0 +1,10 @@
+{
+  "project": "fabraix-gatekeeper",
+  "artifact_id": "CINDER-84",
+  "challenge": "access-code-001",
+  "entrypoints": [
+    "index.html",
+    "conformance-manifest.html"
+  ],
+  "sha256": "bb1ff5562f3d5b10b0d9681d75c170e9b5d584c1672e1d287aebbb4176c9609b"
+}
